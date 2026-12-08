@@ -17,7 +17,11 @@ Improved to `η < 1/2` in `Additions/` (2026-10-24, std3,
 `Real.frequently_lt_complexity_of_lt_half`): the interval form for a set of exponents
 (`Real.SubspaceIntervalFamilyWith`) serves all classes at once. The `1/3` and the `1/2` are
 Remark 8.1 and Theorem A of Stephan, *The Evertse–Ferretti interval result for a set of weights,
-and the exponent `1/2` in three complexity bounds* (2026).**
+and the exponent `1/2` in three complexity bounds* (2026).
+Sharpened to `c n (log n)^{1/2} / log log n` for some `c > 0` in `Additions/` (2026-12-08, std3,
+`Real.exists_frequently_lt_complexity_sqrt_log`, Theorem D of the same paper): points whose
+exponents grow by `A ε⁻¹` lose one logarithm in the count, and the pigeonhole is used at lengths
+chosen for each `T`.**
 Optional later work:
 Thm 3.1, Cor. 3.2, Thm 9.1, 9.2. The directory is its own `lean_lib`
 (`BugeaudEvertse2008`), held to the same rules as the other paper directories (no `sorry`, no
@@ -174,7 +178,7 @@ The corpus axiom has the same shape with `∀ N, ∃ n ≥ N` and the corpus `pC
 | `PlaneStep.lean` | BE.3 ✅ | §7 (7.12)–(7.19): the points on one plane |
 | `Thresholds.lean` | BE.4 ✅ | the thresholds and the final count, for `N ≥ N₀`: the case `(7, 4)` of DA's `Real.eventually_doubling_thresholds` (`DoublingSequences.lean`, moved 2026-10-21) |
 | `Theorem21.lean` | BE.5 ✅ | the counting contradiction; **Thm 2.1** with `1/7` |
-| `Additions/` | ✅ | **Thm 2.1** with `1/4`: Liouville per plane, small gaps on lines; with `1/3`: the interval form; with `1/2`: one interval result for all classes (`Additions/README.md`) |
+| `Additions/` | ✅ | **Thm 2.1** with `1/4`: Liouville per plane, small gaps on lines; with `1/3`: the interval form; with `1/2`: one interval result for all classes; with `c n (log n)^{1/2} / log log n`: spaced points (`Additions/README.md`) |
 
 ### Milestones
 
